@@ -12,8 +12,10 @@
 * E-mails by 'random' sources, possibly with inside information about competitors. reliability unknown, might be malicious
 * Internal email from departments with most reliable information
 
-Production process:
+**Production process**
+
 Each stage takes a certain amount of time, as basetime * modifiers. Modifiers are staff level, build quality, additional features (eg, turbo adds time to 'head' stage).
+
 Optional: produce 1 (engine or entire car) and test, see reactions of market etc before officially producing.
 Each stage can be done at different stations (but not necessarily), to (if staff is available) produce this.
 
