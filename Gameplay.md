@@ -1,10 +1,10 @@
-**Basic concepts:**
-Start with small shed as garage and a small office
-Expand facilities, hire staff (certain things outsourceable to staff at certain point)
-Create own cars, both in design (tricky to emulate popularity, but try to get a time-specific preference maybe?)
-Economy, laws (emission, safety) and competition all influence sales of models
-Introduce prototypes to gain popularity, but without follow up less effect
-Dealers: Try to get more dealers interested to sell your cars, have a world/country map that shows what cities you have dealers.
+**Basic concepts**
+* Start with small shed as garage and a small office
+* Expand facilities, hire staff (certain things outsourceable to staff at certain point)
+* Create own cars, both in design (tricky to emulate popularity, but try to get a time-specific preference maybe?)
+* Economy, laws (emission, safety) and competition all influence sales of models
+* Introduce prototypes to gain popularity, but without follow up less effect
+* Dealers: Try to get more dealers interested to sell your cars, have a world/country map that shows what cities you have dealers.
 
 **Information feeds**
 * News website/social media like 'website'? Would be cool, watch what's happening in the world but also watch page for competition to see what they are up to. Make own posts to SM, but also have PR           
